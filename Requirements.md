@@ -1,0 +1,14 @@
+## 1 Introduction
+### 1.1 Need and Purpose
+With an increasing number of constraints in slot and classroom allotment to courses, the difficulty increases, making it time-consuming and error-prone to do it manually. Hence there is a need for a convenient, correct, and efficient solution that can be extended in the future. The Time Table Assist tool fills this need, satisfying different constraints in course scheduling. Since this is a web-based application, the CRC team does not have to manually install it on different machines and work with multiple dependencies.
+ 
+### 1.2 Intended Audience
+This document is intended for the CRC team of IIT Mandi.
+
+## 2 Description
+### 2.1 Features and Functions
+The software implements the three major constraints that occur during creating a timetable:
+(i) Basket constraint: Two or more discipline core courses of a particular batch or elective courses from the same basket should not be assigned the same slot
+(ii) Classroom constraint: The same room can only be assigned to at most one course in a particular slot.
+(iii) Instructor constraint: Courses offered by a particular instructor should be in separate slots.
+
