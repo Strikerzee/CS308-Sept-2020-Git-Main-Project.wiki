@@ -11,4 +11,5 @@ The software implements the three major constraints that occur during creating a
 (i) Basket constraint: Two or more discipline core courses of a particular batch or elective courses from the same basket should not be assigned the same slot
 (ii) Classroom constraint: The same room can only be assigned to at most one course in a particular slot.
 (iii) Instructor constraint: Courses offered by a particular instructor should be in separate slots.
+(iv) This time-table assist tool monitors the updates done by the user and check if it follows all th stated constraints. If not, it propmts user that the update can not be done in that way.
 
