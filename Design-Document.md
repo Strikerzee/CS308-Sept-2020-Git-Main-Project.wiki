@@ -19,7 +19,12 @@ The software is based on Flask - Python and React - TypeScript.
 
 ## **2. Detailed Design**
 
-### _**2.1 Flow of Control**_
+### _**2.1 User Interface**_
+The user interface is very intuitive, it has two components; First, A tabular component with header row describing slots from A to H so the user can accordingly enter the courses under the desired slot, Second is a notification text box where user will be notified if there is clash in a given entry, if the course entered does not exist, the course has already been added and other such conflicting scenarios. Once the data from the files containing information about list of courses is loaded the user will be notified and can start entering the courses one by one without worrying about the missing the conflicts. User can update the entry to resolve the conflicts and can continuously monitor the notification box until all the errors are resolved.
+
+**Anvay - Add a snapshot of starting page highlighting the the above mentioned components**
+**Anvay - Add a snapshot add some data to show the conflicts**
+**Anvay - Add a snapshot add some data to show no conflicts - all's good so far**
 
 ### _**2.2 Flow of Control**_
 
