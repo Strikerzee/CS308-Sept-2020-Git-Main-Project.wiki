@@ -16,20 +16,19 @@ The software is based on Flask - Python and React - TypeScript.
 
 ### _**1.4 References**_
 [1]. [WTForms](https://wtforms.readthedocs.io/en/2.3.x/)<br>
-[2]. [MySQL Tutorial](https://www.mysqltutorial.org/)<br>
-[3]. [W3.CSS Slideshow](https://www.w3schools.com/w3css/w3css_slideshow.asp)
 
 ## **2. Detailed Design**
-### _**2.1 Database Schema**_
-![Relational Diagram](https://github.com/rishi-s8/book-slots/blob/main/static/diagram.png)
+
+### _**2.1 Flow of Control**_
 
 ### _**2.2 Flow of Control**_
-By default, the Software runs on localhost `127.0.0.1:5000`. The API, `app.py`, that runs the application is written in Python and uses the Flask framework. 
+
+### _**2.3 Flow of Control**_
+By default, the Software runs on localhost `127.0.0.1:5000`. The API, `LAPTimeTableAssist.py`, that runs the application is written in Python and uses the Flask framework.
 #### Each time we send a request to fetch a particular URL, the API executes the corresponding SQL Queries and renders the mentioned webpage from `templates/` for the user. The user may perform different actions on the webpage that would execute as per the defined functions of the backend, often resulting in adding to or modifying the database `c4dfedBooking`.
 - A user starts on the `HOME` page. Here, he has an option to register as a new user or login as an existing user. On registering he is added to the `users` table. Only 1 registration is allowed with an email address in order to avoid duplicate entries by the same user.
 - Once logged in, he has access to the list of types of equipment available for booking in the C4DFED Lab. He may choose either of those, go to the booking page and send the booking request. 
 - Now, the booking request is added to the `Bookings` table with the status `Awaited` which is only accessible to an `admin account`. Additionally, the admin can see the history of all the users. 
-
 
 ## **3. Getting Started**
 1. Install `Mysql`.
@@ -40,7 +39,7 @@ By default, the Software runs on localhost `127.0.0.1:5000`. The API, `app.py`, 
 6. Visit `localhost`.
 
 ### Note
-The API assumes MySQL user root with no password. This can be changed in `app.py` if the MySQL installation on the machine has a password set for root. 
+The API assumes MySQL user root with no password. This can be changed in `app.py` if the MySQL installation on the machine has a password set for root.
 
 ## **4. Next Steps**
 - Admin would have the right to change the `RequestStatus` to `Accepted` and book that time slot or `Reschedule` it or `Reject` it. [Nivedit]
