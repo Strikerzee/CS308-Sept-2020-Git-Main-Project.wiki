@@ -14,9 +14,6 @@ We are working on making a assistance platform for the CRC (Classroom Committee)
 ### _**1.3 Environment**_
 The software is based on Flask - Python and React - TypeScript.
 
-### _**1.4 References**_
-[1]. [WTForms](https://wtforms.readthedocs.io/en/2.3.x/)<br>
-
 ## **2. Detailed Design**
 
 ### _**2.1 User Interface**_
