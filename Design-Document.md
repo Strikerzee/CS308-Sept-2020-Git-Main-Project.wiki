@@ -27,9 +27,9 @@ The user interface is very intuitive, it has two components; First, A tabular co
 
 ### _**2.3 Flow of Control**_
 By default, the Software runs on localhost `127.0.0.1:5000`. The API, `LAPTimeTableAssist.py`, that runs the application is written in Python and uses the Flask framework.
-#### Each time we send a request to fetch a particular URL, the API executes the corresponding SQL Queries and renders the mentioned webpage from `templates/` for the user. The user may perform different actions on the webpage that would execute as per the defined functions of the backend, often resulting in adding to or modifying the database `c4dfedBooking`.
+#### Each time we send a request to fetch from the endpoint '/', the API computes the matrix which represents the clashing courses. We can then fetch from the '/endpoint' the computed matrix.
 - A user starts on the `HOME` page. Here, he has an option to register as a new user or login as an existing user. On registering he is added to the `users` table. Only 1 registration is allowed with an email address in order to avoid duplicate entries by the same user.
-- Once logged in, he has access to the list of types of equipment available for booking in the C4DFED Lab. He may choose either of those, go to the booking page and send the booking request. 
+- Once logged in, he has access to the list of types of equipment available for booking in the C4DFED Lab. He may choose either of those, go to the booking page and send the booking request.
 - Now, the booking request is added to the `Bookings` table with the status `Awaited` which is only accessible to an `admin account`. Additionally, the admin can see the history of all the users. 
 
 ## **3. Getting Started**
@@ -41,12 +41,4 @@ By default, the Software runs on localhost `127.0.0.1:5000`. The API, `LAPTimeTa
 6. Visit `localhost`.
 
 ### Note
-The API assumes MySQL user root with no password. This can be changed in `app.py` if the MySQL installation on the machine has a password set for root.
-
-## **4. Next Steps**
-- Admin would have the right to change the `RequestStatus` to `Accepted` and book that time slot or `Reschedule` it or `Reject` it. [Nivedit]
-- A user will be able to see his profile & request status. [Yashika: done]
-- A calendar for the admin to display the available slots for particular equipment. [Rishi]
-- There will be a cost associated with each equipment for different account types. [Yashika: done]
-- Add a remark stating the Payment details on the Booking Page. [Yashika: done]
-- User's Profile should have a Bill record stating the `Paid` and `Due Amount`.  [Yashika]
+The API assumes that "Course slotting" is the name of the sheet.
