@@ -69,9 +69,12 @@ By default, the backend runs on localhost `127.0.0.1:5000`and the frontend runs 
 ## **3. Getting Started**
 Following are the steps to run the application locally on your machine. 
 
-1. Install 'nodejs' : `sudo apt install nodejs`.
-2. Install 'npm' : `sudo apt install npm`.
-3. Install python packages from requirements document : `pip install -r requirements.txt`.
+1. Install 'nodejs': `sudo apt install nodejs`.
+2. Install 'npm': `sudo apt install npm`.
+3. Install node modules by running `npm install` in the TimetableApp directory
+4. Install python packages from requirements document: `pip install -r requirements.txt`.
+5. Run the flask server using `flask run` in the project's root 
+6. Run the app using the npm script `npm start`
 
 Once the application is hosted on a server, none of the above steps and requirements are necessary. It can then be easily accessed through a URL on the IIT Mandi network. 
 
