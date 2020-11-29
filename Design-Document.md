@@ -32,12 +32,20 @@ By default, the Software runs on localhost `127.0.0.1:5000`. The API, `LAPTimeTa
 - Once logged in, he has access to the list of types of equipment available for booking in the C4DFED Lab. He may choose either of those, go to the booking page and send the booking request.
 - Now, the booking request is added to the `Bookings` table with the status `Awaited` which is only accessible to an `admin account`. Additionally, the admin can see the history of all the users. 
 
+### _**2.3 Data Structures and Algorithms**_
+
+
+
+
 ## **3. Getting Started**
+Following are the steps to run the application locally on your machine. 
 
 1. Install 'nodejs' : `sudo apt install nodejs`.
 2. Install 'npm' : `sudo apt install npm`.
 3. Install python packages from requirements document : `pip install -r requirements.txt`.
 
+Once the application is hosted on a server, none of the above steps and requirements are necessary. It can then be easily accessed through a URL on the IIT Mandi network. 
 
 ### Note
 The API assumes that "Course slotting" is the name of the sheet.
+
