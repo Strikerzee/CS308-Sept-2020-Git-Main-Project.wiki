@@ -30,7 +30,7 @@ The user interface is very intuitive, it has two components; First, A tabular co
 
 By default, the Software runs on localhost `127.0.0.1:5000`. The API, `LAPTimeTableAssist.py`, that runs the application is written in Python and uses the Flask framework.
 #### Each time we send a request to fetch from the endpoint '/', the API computes the matrix which represents the clashing courses. We can then fetch from the '/endpoint' the computed matrix.
-- The user starts on the `/` page. Here, he sees the home page of the application, consisting of an empty time table with slots from A-H. He can start filling in courses in these slots as per his choice. 
+- The user starts on the `/` page. Here, he sees the home page of the application, consisting of an empty time table with slots from `A-H`. He can start filling in courses in these slots as per his choice. 
 - The application creates a Google sheet which can be downloaded when the user has finished creating the time table. 
 - If there is a clash or error in the courses entered, the user is notified by the application. The notification does not disappear until the user fixes the problem. 
 - The page has two buttons, `Update` and `Fetch`. The `Update` button is used to reflect the changes made by the user in the Google sheet. The `Fetch` button is used load data from the sheet into the application. In this way, the user has two choices to input data, either manually populate, or fetch from Google sheet. 
