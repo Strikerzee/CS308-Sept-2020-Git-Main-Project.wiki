@@ -33,15 +33,10 @@ By default, the Software runs on localhost `127.0.0.1:5000`. The API, `LAPTimeTa
 - Now, the booking request is added to the `Bookings` table with the status `Awaited` which is only accessible to an `admin account`. Additionally, the admin can see the history of all the users. 
 
 ## **3. Getting Started**
-1. Install `Mysql`.
-2. Install Requirements : `pip3 install -r requirements.txt`.
-3. Create database: `mysqladmin -u root create c4dfedBooking`.
-4. Import dump : `mysql -u root c4dfedBooking < c4dfedBooking.sql`
-5. Run App: `python3 app.py`.
-6. Visit `localhost`.
 
-1. Install 'nodejs' : sudo apt install nodejs
-2. Install 'npm' : sudo apt install npm
+1. Install 'nodejs' : `sudo apt install nodejs`.
+2. Install 'npm' : `sudo apt install npm`.
+
 
 ### Note
 The API assumes that "Course slotting" is the name of the sheet.
