@@ -39,12 +39,8 @@ Note: Each time we send a request to fetch from the endpoint '/', the API comput
 
 ### _**2.3 Data Structures**_
 
-* map/dict - Used for saving and viewing constraints for courses. 
-
-#### key: 
-course name
-#### value: 
-list of courses that clash with the key
+map/dict - Used for saving and viewing constraints for courses. 
+(#### key: course name, value: list of courses that clash with the key)
 
 
 ## **3. Getting Started**
