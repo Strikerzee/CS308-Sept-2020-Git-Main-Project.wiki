@@ -3,6 +3,7 @@
 |Version   | Date |Description   |
 |---|---|---|
 |v1.0   | Nov. 12, 2020 | Initial Version  |
+|v2.0   | Nov. 30, 2020 | Final Version  |
 
 ## **1. Introduction**
 ### _**1.1 Overview of document**_
