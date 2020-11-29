@@ -34,7 +34,10 @@ By default, the Software runs on localhost `127.0.0.1:5000`. The API, `LAPTimeTa
 
 ### _**2.3 Data Structures and Algorithms**_
 
+map - saving and viewing constraints for courses
+key: course name, value: list of courses that clash with the key
 
+Algorithm used : 
 
 
 ## **3. Getting Started**
