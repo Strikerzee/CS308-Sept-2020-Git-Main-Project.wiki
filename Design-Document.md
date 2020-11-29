@@ -23,7 +23,6 @@ The user interface is very intuitive, it has two components; first, a tabular co
 **Add a snapshot add some data to show the conflicts** <br>
 **Add a snapshot add some data to show no conflicts - all's good so far**
 
-![](file:///home/anvay/Pictures/Sheet1.png)
 
 ### _**2.2 Flow of Control**_
 
