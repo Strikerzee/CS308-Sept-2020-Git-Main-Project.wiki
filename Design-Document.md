@@ -1,4 +1,4 @@
-# TIMETABLE ASSIST TOOL
+# Timetable Assist Tool
 
 |Version   | Date |Description   |
 |---|---|---|
