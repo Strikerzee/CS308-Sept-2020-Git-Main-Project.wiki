@@ -76,7 +76,8 @@ Following are the steps to run the application locally on your machine.
 5. Run the flask server using `flask run` in the project's root 
 6. Run the app using the npm script `npm start`
 
-Once the application is hosted on a server, none of the above steps and requirements are necessary. It can then be easily accessed through a URL on the IIT Mandi network. 
+Visit localhost:8080 on your browser to access the application.<br>
+Once the application is hosted on a server, none of the above steps and requirements is necessary. It can then be easily accessed through a URL on the IIT Mandi network. 
 
 ### Note
 The API assumes that "Course slotting" is the name of the sheet.
