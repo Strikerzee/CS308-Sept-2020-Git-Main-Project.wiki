@@ -35,7 +35,7 @@ By default, the Software runs on localhost `127.0.0.1:5000`. The API, `LAPTimeTa
 - If there is a clash or error in the courses entered, the user is notified by the application. The notification does not disappear until the user fixes the problem. 
 - The page has two buttons, `Update` and `Fetch`. The `Update` button is used to reflect the changes made by the user in the Google sheet. The `Fetch` button is used load data from the sheet into the application. In this way, the user has two choices to input data, either manually populate, or fetch from Google sheet. 
 
-####Each time we send a request to fetch from the endpoint '/', the API computes the matrix which represents the clashing courses. We can then fetch from the '/endpoint' the computed matrix.
+#### Each time we send a request to fetch from the endpoint '/', the API computes the matrix which represents the clashing courses. We can then fetch from the '/endpoint' the computed matrix.
 
 ### _**2.3 Data Structures and Algorithms**_
 
