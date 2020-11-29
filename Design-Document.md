@@ -40,5 +40,8 @@ By default, the Software runs on localhost `127.0.0.1:5000`. The API, `LAPTimeTa
 5. Run App: `python3 app.py`.
 6. Visit `localhost`.
 
+1. Install 'nodejs' : sudo apt install nodejs
+2. Install 'npm' : sudo apt install npm
+
 ### Note
 The API assumes that "Course slotting" is the name of the sheet.
