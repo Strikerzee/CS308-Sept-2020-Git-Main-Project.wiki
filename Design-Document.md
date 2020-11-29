@@ -27,9 +27,13 @@ The user interface is very intuitive, it has two components; first, a tabular co
 ### _**2.2 Flow of Control**_
 
 By default, the backend runs on localhost `127.0.0.1:5000`and the frontend runs on localhost `127.0.0.1:8080`. The API, `LAPTimeTableAssist.py`, that runs the application is written in Python and uses the Flask framework.
+- The application uses a Google sheet which can be downloaded when the user has finished creating the time table. This sheet contains 4 worksheets. 
+1. How to Use these sheets: Information regarding usage of sheets (same as displayed below).
+2. Slot allocation: Shows the final allocation that are updated at the front end
+3. List of courses: Enter the instructor for each course
+4. Course grouping: Input the courses that can NOT be in the same slot
 
 - The user starts on the `/` page. Here, he sees the home page of the application, consisting of an empty time table with slots from `A-H`. He can start filling in courses in these slots as per his choice. 
-- The application uses a Google sheet which can be downloaded when the user has finished creating the time table. 
 - If there is a clash or error in the courses entered, the user is notified by the application. The notification does not disappear until the user fixes the problem. 
 - The page has two buttons, `Update` and `Fetch`. The `Update` button is used to reflect the changes made by the user in the Google sheet. The `Fetch` button is used load data from the sheet into the application. In this way, the user has two choices to input data, either manually populate, or fetch from Google sheet. 
 
