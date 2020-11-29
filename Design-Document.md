@@ -22,15 +22,15 @@ The user interface is very intuitive, it has two components; first, a tabular co
 
 **Snapshot of starting page highlighting the the above mentioned components** <br>
 
-![](https://github.com/Strikerzee/CS308-Sept-2020-Git-Main-Project/blob/master/TTpics/TimetableHome.png)
+![](https://github.com/Strikerzee/CS308-Sept-2020-Git-Main-Project/blob/master/TimeTableUI/TimetableHome.png)
 
 **Snapshot add some data to show no conflicts - All good here!**<br>
 
-![](https://github.com/Strikerzee/CS308-Sept-2020-Git-Main-Project/blob/master/TTpics/Allgood.png)
+![](https://github.com/Strikerzee/CS308-Sept-2020-Git-Main-Project/blob/master/TimeTableUI/Allgood.png)
 
 **Snapshot add some data to show the conflicts** <br>
 
-![](https://github.com/Strikerzee/CS308-Sept-2020-Git-Main-Project/blob/master/TTpics/ErrorsTT.png)
+![](https://github.com/Strikerzee/CS308-Sept-2020-Git-Main-Project/blob/master/TimeTableUI/ErrorsTT.png)
 
 
 ### _**2.2 Flow of Control**_
