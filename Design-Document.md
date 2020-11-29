@@ -26,7 +26,7 @@ The user interface is very intuitive, it has two components; first, a tabular co
 
 ### _**2.2 Flow of Control**_
 
-By default, the backend runs on localhost `127.0.0.1:5000`and the frontend runs on `localhost `127.0.0.1:8080`. The API, `LAPTimeTableAssist.py`, that runs the application is written in Python and uses the Flask framework.
+By default, the backend runs on localhost `127.0.0.1:5000`and the frontend runs on localhost `127.0.0.1:8080`. The API, `LAPTimeTableAssist.py`, that runs the application is written in Python and uses the Flask framework.
 
 - The user starts on the `/` page. Here, he sees the home page of the application, consisting of an empty time table with slots from `A-H`. He can start filling in courses in these slots as per his choice. 
 - The application uses a Google sheet which can be downloaded when the user has finished creating the time table. 
