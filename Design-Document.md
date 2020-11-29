@@ -36,6 +36,7 @@ By default, the Software runs on localhost `127.0.0.1:5000`. The API, `LAPTimeTa
 
 1. Install 'nodejs' : `sudo apt install nodejs`.
 2. Install 'npm' : `sudo apt install npm`.
+3. Install python packages from requirements document : `pip install -r requirements.txt`.
 
 
 ### Note
