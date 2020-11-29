@@ -19,9 +19,17 @@ The software is based on Flask - Python and React - TypeScript.
 ### _**2.1 User Interface**_
 The user interface is very intuitive, it has two components; first, a tabular component with header row describing slots from A to H so the user can accordingly enter the courses under the desired slot, second is a notification text box where user will be notified if there is clash in a given entry, if the course entered does not exist, the course has already been added and other such conflicting scenarios. Once the data from the files containing information about list of courses is loaded the user will be notified and can start entering the courses one by one without worrying about the missing the conflicts. User can update the entry to resolve the conflicts and can continuously monitor the notification box until all the errors are resolved.
 
-**Add a snapshot of starting page highlighting the the above mentioned components** <br>
-**Add a snapshot add some data to show the conflicts** <br>
-**Add a snapshot add some data to show no conflicts - all's good so far**
+**Snapshot of starting page highlighting the the above mentioned components** <br>
+
+![](https://github.com/Strikerzee/CS308-Sept-2020-Git-Main-Project/blob/master/TTpics/TimetableHome.png)
+
+**Snapshot add some data to show no conflicts - All good here!**<br>
+
+![](https://github.com/Strikerzee/CS308-Sept-2020-Git-Main-Project/blob/master/TTpics/Allgood.png)
+
+**Snapshot add some data to show the conflicts** <br>
+
+![](https://github.com/Strikerzee/CS308-Sept-2020-Git-Main-Project/blob/master/TTpics/ErrorsTT.png)
 
 
 ### _**2.2 Flow of Control**_
