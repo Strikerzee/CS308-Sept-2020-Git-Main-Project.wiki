@@ -80,5 +80,8 @@ Visit localhost:8080 on your browser to access the application.<br>
 Once the application is hosted on a server, none of the above steps and requirements is necessary. It can then be easily accessed through a URL on the IIT Mandi network. 
 
 ### Note
-The API assumes that "Course slotting" is the name of the sheet.
+The API assumes that "Course slotting" is the name of the sheet, and the same account and spreadsheet will be used throughout the timetable making.
 
+## **4. Future of this project**
+1. The project is ready to be deployed on the server and used by the CRC.
+2. Currently it is completely functional, considering all the edits and reads will be done on one single sheet. To support multiple sheets, the credentials concerning every single sheet require to be generated on https://developers.google.com/sheets/api, downloaded and fed as input to the program. Although Team 7 assures that best-efforts were made in figuring out how to automate the credential generation, not many relevant results were found in order to achieve the same in a feasible manner, possibly because automating security credentials generation are considered spam by Google Inc.
